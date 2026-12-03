@@ -327,7 +327,7 @@ if(SM64DS_BUILD_LAUNCHER AND (WIN32 OR MINGW OR MSYS))
     if(NOT EXISTS "${SM64DS_RECOMP_UI_ROOT}/recomp_ui.cmake")
         message(FATAL_ERROR
             "recomp-ui submodule missing. Run "
-            "`git submodule update --init third_party/recomp-ui`.")
+            "`git submodule update --init --recursive -- ndsrecomp`.")
     endif()
     # Mirror the MPH launcher backend switch: SDL3 is the framework default
     # frontend, with SDL2 selectable for fallback builds.
