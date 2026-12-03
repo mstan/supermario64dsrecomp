@@ -88,7 +88,7 @@ cmake -S "$REPO/ndsrecomp/runner" -B "$RUNNER_BUILD" -G "Unix Makefiles" \
   -DCMAKE_BUILD_TYPE=Release \
   -DNDS_BOOTSTRAP_FIRMWARE=ON \
   -DNDS_3D_GEOMETRY=NATIVE \
-  -DNDS_RECOMP_UI_ROOT="$REPO/third_party/recomp-ui" \
+  -DNDS_RECOMP_UI_ROOT="$REPO/ndsrecomp/third_party/recomp-ui" \
   -DCMAKE_PROJECT_nds_runner_INCLUDE="$REPO/cmake/runner-ui.cmake" \
   -DNDS_GENERATED_DIR="$FRAMEWORK_GENERATED" \
   -DNDS_SM64DS_BANK_DIR="$TITLE_BANK_DIR"

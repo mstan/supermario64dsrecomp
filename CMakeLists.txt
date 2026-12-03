@@ -322,7 +322,7 @@ endif()
 option(SM64DS_BUILD_LAUNCHER "Build the SM64DS recomp-ui launcher" ON)
 if(SM64DS_BUILD_LAUNCHER AND (WIN32 OR MINGW OR MSYS))
     set(SM64DS_RECOMP_UI_ROOT
-        "${CMAKE_CURRENT_SOURCE_DIR}/third_party/recomp-ui"
+        "${NDSRECOMP_ROOT}/third_party/recomp-ui"
         CACHE PATH "Path to the recomp-ui checkout")
     if(NOT EXISTS "${SM64DS_RECOMP_UI_ROOT}/recomp_ui.cmake")
         message(FATAL_ERROR
