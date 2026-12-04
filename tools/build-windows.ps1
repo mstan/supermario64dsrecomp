@@ -94,8 +94,7 @@ try {
     '-G', $Generator, '-S', "$root\ndsrecomp\runner",
     '-DCMAKE_BUILD_TYPE=Release', '-DNDS_BOOTSTRAP_FIRMWARE=ON',
     '-DNDS_3D_GEOMETRY=NATIVE', "-DNDS_SDL_BACKEND=$SdlBackend",
-    "-DNDS_RECOMP_UI_ROOT=$root\third_party\recomp-ui",
-    "-DCMAKE_PROJECT_nds_runner_INCLUDE=$root\cmake\runner-ui.cmake",
+    "-DNDS_RECOMP_UI_ROOT=$root\ndsrecomp\third_party\recomp-ui",
     "-DNDS_GENERATED_DIR=$frameworkGenerated",
     "-DNDS_SM64DS_BANK_DIR=$titleBankDir"
   )
