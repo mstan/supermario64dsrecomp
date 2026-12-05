@@ -1,5 +1,7 @@
 # Framework pin history
 
+Current builds use the engine-owned UI and build entry point. The entries below are historical records; older commands, switches and limitations are not current setup instructions.
+
 The `ndsrecomp` framework and the `third_party/recomp-ui` launcher UI are
 pinned as Git submodules. `game.toml`'s `[framework] pin` records the same
 framework commit so the packagers can validate it without Git.
