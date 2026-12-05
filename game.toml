@@ -14,6 +14,10 @@ sha256 = "ce5829aaa79f06c67140ed1f45cbca738b0a9d0180538c8c1498472d859db032"
 # widescreen remains launcher-mod owned, but the title defaults to the
 # detached two-window arrangement it uses.
 screen_layout = "separate"
+adaptive_capability = "top"
+adaptive_width = 448
+adaptive_skybox_fill = true
+adaptive_guest_culling = true
 # Host presentation quality. Both stay off/1x by default so deterministic
 # baselines retain their exact native-pixel presentation cost.
 supersampling = 1
@@ -47,3 +51,75 @@ address_compatible = true
 use = "exact ARM9 function names, modes, sizes, module layout, and future overlays"
 
 # Upstream and the verified local dump both target ASMP revision 0 (Europe).
+
+[build]
+
+[launcher]
+profile = "SuperMario64DSRecomp"
+mod_prefix = "sm64ds"
+boxart = "assets/boxart_sm64ds_eu.tga"
+legacy_settings = "sm64ds_mods.ini"
+save_path = "saves/sm64ds_europe.sav"
+screen_layout = 1
+online = false
+prime_controls = false
+hd_rendering = true
+# HD Rendering starts at4x; the shared Mods page retains saved choices.
+internal_resolution = 4
+texture_upscale = 1
+antialiasing = 0
+
+[[build.banks]]
+name = "sm64ds_arm9"
+cpu = "arm9"
+role = "main"
+image = "arm9"
+shards = 16
+priority = 10
+[[build.banks.coverage]]
+file = "coverage/original-entry-points.json"
+key = "arm9"
+
+[[build.banks]]
+name = "sm64ds_arm7"
+cpu = "arm7"
+role = "main"
+image = "arm7"
+shards = 2
+priority = 10
+[[build.banks.coverage]]
+file = "coverage/original-entry-points.json"
+key = "arm7"
+
+[[build.banks]]
+name = "sm64ds_arm9_autoload_1"
+cpu = "arm9"
+role = "alias"
+image = "arm9:autoload:1"
+shards = 16
+priority = 0
+[[build.banks.coverage]]
+file = "coverage/original-entry-points.json"
+key = "arm9:autoload:1"
+
+[[build.banks]]
+name = "sm64ds_arm7_autoload_1"
+cpu = "arm7"
+role = "alias"
+image = "arm7:autoload:1"
+shards = 2
+priority = 0
+[[build.banks.coverage]]
+file = "coverage/original-entry-points.json"
+key = "arm7:autoload:1"
+
+[[build.banks]]
+name = "sm64ds_arm7_autoload_2"
+cpu = "arm7"
+role = "alias"
+image = "arm7:autoload:2"
+shards = 2
+priority = 0
+[[build.banks.coverage]]
+file = "coverage/original-entry-points.json"
+key = "arm7:autoload:2"
