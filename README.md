@@ -44,6 +44,6 @@ The pinned [SM64DS decompilation](https://github.com/tangosdev/sm64ds-decomp) su
 
 ## Licensing
 
-This repository's original data and artwork retain the terms in [LICENSE](LICENSE). The engine and its dependencies retain their own licenses. Combined runner binaries are GPL-3.0-or-later because the engine includes melonDS; see [LICENSE-GPL](LICENSE-GPL) and the engine's component notices. Supply corresponding source when distributing binaries.
+This repository's original source and metadata retain the terms in [LICENSE](LICENSE). Nintendo owns the launcher cover artwork; see [its attribution](assets/README.md). The engine and its dependencies retain their own licenses. Combined runner binaries are GPL-3.0-or-later because the engine includes melonDS; see [LICENSE-GPL](LICENSE-GPL) and the engine's component notices. Supply corresponding source when distributing binaries.
 
 No cartridge, BIOS, firmware, extracted asset, raw capture, save or generated source is included in this repository. Compiled game code belongs in the built executable.

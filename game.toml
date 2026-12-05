@@ -41,7 +41,7 @@ size = 0x00024b24
 
 [framework]
 path = "ndsrecomp"
-pin = "57656268897413a9d3d9409671f643de950fd8d3"
+pin = "1bce75c1302fa9274bfd893c10f77c7d1430577c"
 
 [decomp]
 url = "https://github.com/tangosdev/sm64ds-decomp.git"
@@ -123,3 +123,6 @@ priority = 0
 [[build.banks.coverage]]
 file = "coverage/original-entry-points.json"
 key = "arm7:autoload:2"
+
+[package.asset_notices]
+"assets/img/boxart.tga" = { source = "assets/boxart_sm64ds_eu.tga", notice = "assets/README.md" }
