@@ -41,7 +41,7 @@ size = 0x00024b24
 
 [framework]
 path = "ndsrecomp"
-pin = "1bce75c1302fa9274bfd893c10f77c7d1430577c"
+pin = "f4723df38e2d2cc28c3b3ad9fb8add0b06980cfb"
 
 [decomp]
 url = "https://github.com/tangosdev/sm64ds-decomp.git"
